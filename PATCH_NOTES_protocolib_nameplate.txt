@@ -1,0 +1,19 @@
+Experimental ProtocolLib per-player nameplate branch.
+
+Added:
+- ProtocolLib provided dependency and softdepend.
+- hooks.protocollib.enabled
+- nameplates.* config section
+- Commu NPC display.dynamic-nameplate and display.overhead-name.modes
+- ProtocolLibHook
+- DisplayResolver
+- PlayerNameplateService (experimental)
+
+Behavior:
+- Hides default Citizens nameplates through a scoreboard team for NPCs with dynamic-nameplate enabled.
+- Spawns a client-side armor-stand nameplate packet per player.
+- Resolves the overhead name per player using existing condition blocks and variable checks.
+- Refreshes the requesting player's nameplates when variables are changed through VariableService.
+
+Caveat:
+- This is an experimental source branch and still needs real server validation with Paper + Citizens + ProtocolLib.

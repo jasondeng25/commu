@@ -1,0 +1,56 @@
+dialogue-sets:
+  tutorial_core:
+    pages:
+      generic_unavailable:
+        lines:
+          - text: "..."
+            delay-ticks: 10
+          - text: "This NPC has nothing configured yet."
+        options:
+          - id: close
+            text: "Leave"
+            actions:
+              - type: close
+
+      emily_intro:
+        default-line-delay-ticks: 24
+        end-delay-ticks: 30
+        lines:
+          - text: "Welcome to the outpost."
+          - text: "Before anything else, you need to register."
+            delay-ticks: 36
+        options:
+          - id: accept_intro
+            text: "Understood."
+            actions:
+              - type: start-quest
+                quest: newcomer_intro
+              - type: goto-stage
+                quest: newcomer_intro
+                stage: talk_sergeant
+              - type: close
+
+      dispatcher_finish@conflict:
+        conditions:
+          - type: variable_compare
+            variable: sergeant_conflict
+            operator: "=="
+            value: 1
+        lines:
+          - text: "So you already managed to pick a fight with the sergeant."
+          - text: "Try not to make this a habit."
+        options:
+          - id: understood
+            text: "I got it."
+            actions:
+              - type: close
+
+      dispatcher_finish:
+        lines:
+          - text: "Registration complete."
+          - text: "Come back tomorrow if you want work."
+        options:
+          - id: leave
+            text: "Thanks."
+            actions:
+              - type: close

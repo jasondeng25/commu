@@ -1,0 +1,40 @@
+npcs:
+  emily:
+    citizens-id: 12
+    display-name: "艾米丽"
+    default-page: emily_intro
+    display:
+      dynamic-nameplate: true
+      overhead-name:
+        modes:
+          - text: "艾米丽"
+            conditions:
+              - preset: knows_emily
+          - text: "???"
+    assignments:
+      - type: dialogue_set
+        id: tutorial_core
+        priority: 100
+      - type: quest_entry
+        id: newcomer_intro:start
+        priority: 100
+
+  sergeant:
+    citizens-id: 15
+    display-name: "士官长"
+    default-page: sergeant_intro
+    display:
+      dynamic-nameplate: true
+      overhead-name:
+        modes:
+          - text: "士官长"
+            conditions:
+              - type: variable_compare
+                variable: knows_sergeant
+                operator: "=="
+                value: "1"
+          - text: "???"
+    assignments:
+      - type: dialogue_set
+        id: tutorial_core
+        priority: 100

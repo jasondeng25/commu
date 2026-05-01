@@ -1,0 +1,29 @@
+action-presets:
+  start_newcomer_intro:
+    category: quests
+    display-name: Start newcomer intro
+    description: Starts the intro quest and moves player to talk_sergeant.
+    actions:
+      - type: start-quest
+        quest: newcomer_intro
+      - type: goto-stage
+        quest: newcomer_intro
+        stage: talk_sergeant
+
+  warm_emily_response:
+    category: variables
+    display-name: Emily affection +5
+    description: Raises the Emily NPC relation variable.
+    actions:
+      - type: variable_add
+        npc: emily
+        variable: emily_affection
+        value: 5
+
+  open_denizen_reward:
+    category: denizen
+    display-name: Denizen reward hook
+    description: Offload a complex reward routine to Denizen.
+    actions:
+      - type: denizen_event
+        id: reward_complex

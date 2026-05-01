@@ -1,0 +1,13 @@
+name: Commu
+main: io.github.openai.commu.CommuPlugin
+version: 0.1.0-SNAPSHOT
+api-version: '1.21'
+depend: [Citizens]
+softdepend: [Sentinel, Vault, Denizen, PlaceholderAPI, ProtocolLib]
+commands:
+  commu:
+    description: Commu main command
+    usage: /commu
+permissions:
+  commu.admin:
+    default: op

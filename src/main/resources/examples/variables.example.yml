@@ -1,0 +1,23 @@
+variables:
+  emily_affection:
+    type: integer
+    scope: player_npc
+    default: 0
+    min: -100
+    max: 100
+    display-name: 艾米丽好感度
+    category: affection
+  guard_faction_reputation:
+    type: integer
+    scope: player_global
+    default: 0
+    min: -1000
+    max: 1000
+    display-name: 守卫阵营声望
+    category: faction
+  military_alignment:
+    type: string
+    scope: player_global
+    default: neutral
+    display-name: 军方立场
+    category: alignment

@@ -1,0 +1,25 @@
+quests:
+  newcomer_intro:
+    name: 新生者登记
+    start-stage: talk_sergeant
+    stages:
+      talk_sergeant:
+        pages:
+          emily: emily_idle
+          sergeant: sergeant_report
+          dispatcher: dispatcher_idle
+        unlock-options:
+          sergeant:
+            - report_in
+            - talk_back
+        hide-options:
+          emily:
+            - start_intro
+      report_dispatcher:
+        pages:
+          emily: emily_idle
+          sergeant: sergeant_idle
+          dispatcher: dispatcher_finish
+        unlock-options:
+          dispatcher:
+            - complete_intro

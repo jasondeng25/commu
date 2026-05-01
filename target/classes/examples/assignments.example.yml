@@ -1,0 +1,6 @@
+profiles:
+  sergeant_guard:
+    sentinel-default-target: monsters
+    sentinel-default-ignore: owner
+  mining_dailies:
+    source: dailies.yml

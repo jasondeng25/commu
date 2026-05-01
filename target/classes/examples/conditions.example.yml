@@ -1,0 +1,21 @@
+condition-presets:
+  emily_friendly:
+    category: relationship
+    display-name: Emily friendly
+    description: Emily affection is at least 10.
+    blocks:
+      - type: variable_compare
+        npc: emily
+        variable: emily_affection
+        operator: ">="
+        value: 10
+
+  guard_rep_low:
+    category: faction
+    display-name: Guard reputation low
+    description: Guard faction reputation is below 0.
+    blocks:
+      - type: variable_compare
+        variable: guard_faction_reputation
+        operator: "<"
+        value: 0

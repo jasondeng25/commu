@@ -1,0 +1,27 @@
+default-page-fallback: generic_unavailable
+conversation:
+  default-line-delay-ticks: 20
+  default-end-delay-ticks: 20
+  option-expire-seconds: 20
+  session-expire-seconds: 45
+  interrupt-distance: 8.0
+  option-input-mode: CHAT_CLICK
+hooks:
+  denizen:
+    enabled: true
+    event-prefix: commu
+  placeholderapi:
+    enabled: true
+
+  protocollib:
+    enabled: true
+nameplates:
+  enabled: true
+  dynamic-per-player: true
+  view-distance: 24.0
+  y-offset: 0.45
+  tick-interval: 20
+
+
+debug:
+  citizens-identity-probe: true

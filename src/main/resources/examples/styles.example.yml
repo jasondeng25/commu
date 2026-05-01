@@ -1,0 +1,27 @@
+chat:
+  prefix-format: "<gray>【<gold>{prefix}</gold>】</gray>"
+  line-format: "{prefix_component} <white>{text}</white>"
+  unknown-prefix: "???"
+
+system:
+  quest-prefix: ""
+  system-prefix: ""
+  quest-format: "<yellow>{text}</yellow>"
+  info-format: "<gray>{text}</gray>"
+  error-format: "<red>{text}</red>"
+  show-click-hint: false
+  click-hint: ""
+
+options:
+  normal: "<gray>〔<white>{index}</white>〕</gray> <white>{text}</white>"
+  quest: "<gray>〔<gold>{index}</gold>〕</gray> <yellow>{text}</yellow>"
+  shop: "<gray>〔<green>{index}</green>〕</gray> <white>{text}</white>"
+  danger: "<gray>〔<red>{index}</red>〕</gray> <red>{text}</red>"
+  locked: "<dark_gray>〔X〕 {text}</dark_gray>"
+
+hover:
+  normal: "<gray>点击选择</gray>"
+  quest: "<gray>点击推进这一步</gray>"
+  shop: "<gray>点击查看或购买</gray>"
+  danger: "<gray>这可能引发冲突</gray>"
+  locked: "<gray>现在还不能这样做</gray>"
